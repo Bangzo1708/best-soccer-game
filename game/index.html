@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tropika Kickoff: a floodlit 5v5 arcade soccer game for keyboard and mouse.">
+<title>Tropika Kickoff — 5v5 Arcade Soccer</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #06231d;
+    overflow: hidden;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  #stage {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+      radial-gradient(1200px 500px at 50% -10%, #14532d 0%, #06231d 60%),
+      #06231d;
+  }
+  canvas#game {
+    display: block;
+    max-width: 100vw;
+    max-height: 100vh;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+    border-radius: 10px;
+    cursor: crosshair;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Tropika Kickoff soccer game"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
